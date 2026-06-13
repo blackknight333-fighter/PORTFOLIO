@@ -1,0 +1,340 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+:root {
+    --lighting-color:#0089b7
+    --dark-color: #003d62
+    --darker-color: #003251
+    --secondary-color: #fff700
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-size: 62.5%;
+}
+
+body,html {
+    font-family: "Poppins", sans-serif;
+    font-weight: 300;
+    line-height: 1.4;
+    /* hum home project etc per click karege to wo 
+    jis pe click kiya hai us per hi smooth li jana chahiye */
+    scroll-behavior: smooth;
+    color: white;
+}
+
+body {
+    font-size: 1.4rem;
+}
+
+.container {
+    max-width: 1300px;
+    margin: 0 auto;
+   
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+ul {
+    list-style: none;
+}
+
+header {
+    background: purple;
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.3rem;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+}
+
+nav li {
+    font-size: 2rem;
+    font-weight: 900;
+     border-bottom: 0.5rem transparent solid;
+    transition: 0.4s ease-in-out;
+}
+
+nav li:hover {
+     border-bottom: 0.5rem yellow solid;
+     transition: 0.4s ease-in-out;
+}
+
+.logo {
+    font-size: 3rem;
+    font-weight: 800;
+}
+
+/* navbar ke niche ka section img and tag line */
+
+#hero {
+    background: rgba(2, 2, 73, 0.879);
+
+    /* top se thoda niche lane ke liye */
+    padding: 5rem 0;
+    border-bottom: 5px solid lightseagreen;
+
+}
+
+#hero .container {
+    /* tag line niche se side main lane ke liye */
+    display: flex;
+    /* space-between se bhot jada dur hota hai es liye space-around */
+    justify-content: space-around;
+    align-items: center;
+}
+
+.hero_content {
+    display: grid;
+    place-items: center;
+}
+
+#hero h1 {
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.hi_text {
+    font-size: 7rem;
+    font-weight: bold;
+    color: yellow;
+}
+
+.name_text {
+    font-size: 6rem;
+}
+
+#hero h2 {
+    font-size: 4rem;
+    font-weight: bold;
+
+    /* yaha se animation wala css hai jo ki copy peast hai */
+
+   overflow: hidden; /* Ensures the content is not revealed until the animation */
+  border-right: 0.15em solid orange; /* The typwriter cursor */
+  white-space: nowrap; /* Keeps the content on a single line */
+  margin: 0 auto; /* Gives that scrolling effect as the typing happens */ /* Adjust as needed */
+  animation: typing 5s steps(40, end), blink-caret 0.75s step-end infinite;
+}
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+@keyframes blink-caret {
+  from,
+  to {
+    border-color: transparent;
+  }
+  50% {
+    border-color: orange;
+  }
+}
+
+/* PROJECT SECTION */
+
+#project {
+    background: rgba(2, 2, 73, 0.879);
+}
+
+#project h2 {
+    font-size: 6rem;
+    text-align: center;
+    padding: 3rem 0;
+}
+
+.project_container {
+    display: grid;
+    /* responsive page hota hai */
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-gap: 2rem;
+}
+
+.grid_item {
+    /* cornor se thoda side karne ke liye */
+    display: grid;
+    place-items: center;
+}
+
+.card {
+    width: 370px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0.7rem;
+    overflow: hidden;
+    transition: 0.3s ease-in-out;
+}
+
+/* new */
+.card img {
+    width: 400px;
+    height: 400px;
+    border: 2px solid purple;
+    border-radius: 13px;
+    box-shadow: 4px 7px 7px 0px red;
+    cursor: pointer;
+    margin: 10px;
+    transition: 400ms;
+}
+
+.card:hover {
+    transform: scale(1.06);
+    transition: 0.4s ease-in-out;
+}
+
+.card:hover img {
+    transform: scale(1.06);
+    transition: 0.3s ease-in-out;
+    opacity: 0.9;
+}
+
+/* project pe arrow ayega to niche se naam aega  */
+
+.card:hover .card_content {
+    background:yellow ;
+    color:black;
+    transform: translateY(0px);
+}
+
+.card_content {
+    padding: 3rem;
+    position: relative;
+    top: -6.6rem;
+    margin-bottom: -6.6rem;
+    transition: 0.6s ease-in-out;
+    /* project ka nam niche se aega */
+    transform: translateY(100px);
+}
+
+.card_content h3 {
+    text-align: center;
+}
+
+/* contact section */
+
+#contact {
+    background: rgb(124, 20, 143);
+}
+
+/* let's tag center main aa jaega */
+#contact h2 {
+    font-size: 6rem;
+    text-align: center;
+    margin: 3rem 0;
+}
+
+/* name or symbole set  */
+#contact .container {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    justify-content: center;
+}
+
+/* twitter or github ko hum ek sidhi line main set karege */
+
+.top_contact {
+    grid-template-columns: repeat(auto-fit, minmax(85px, 1fr));
+    max-width: 800px;
+    display: grid;
+    margin: 0 auto;
+    
+}
+
+.contact_way {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+ 
+/* linkedin twitter ke icon ka size set  */
+.contact_way i {
+    font-size: 4rem;
+}
+ 
+/*linkedin twitter ka size  */
+.contact_way h3 {
+    font-size: 3rem;
+    font-weight: bold;
+
+}
+
+.bottom_contact {
+    grid-template-columns: repeat(auto-fit, minmax(85px, 1fr));
+    max-width: 500px;
+    display: grid;
+    margin: 0 auto;
+    gap: 2rem;
+}
+
+/* FOOOTER HERE */
+
+footer {
+    background:black ;
+    padding: 2rem;
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+}
+
+/* responsive banane ke liye  media query*/
+
+@media(max-with:786px) {
+    html{
+        font-size: 40%;
+    }
+
+    
+    #hero .container {
+        flex-direction: column;
+    }
+
+    #hero_image {
+        display: grid;
+        place-items: center;
+    }
+
+    #contact .container {
+        height: 70vh;
+    }
+
+}
+
+/* mobile ke liye */
+
+@media(max-with:500px) {
+    html {
+        font-size: 32%;
+    }
+
+    #hero .container {
+        flex-direction: column;
+    }
+
+    #hero_image {
+        display: grid;
+        place-items: center;
+    }
+
+    #contact .container {
+        height: 50vh;
+    }
+}
